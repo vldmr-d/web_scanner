@@ -1,0 +1,8 @@
+# Payloads de diagnóstico (no destructivos)
+' OR '1'='1
+"><script>alert(1)</script>
+%27%20OR%201=1--
+<svg/onload=alert(1)>
+test1234
+';
+
